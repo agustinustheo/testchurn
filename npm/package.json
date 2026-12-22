@@ -1,0 +1,11 @@
+{
+  "name": "testchurn",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Reads Git history and warns about tests that probably check implementation details",
+  "bin": { "testchurn": "bin.js" },
+  "files": ["bin.js", "binaries"],
+  "engines": { "node": ">=18" },
+  "keywords": ["test", "lint", "git", "brittle", "mock", "typescript"]
+}
